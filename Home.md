@@ -34,4 +34,4 @@
 
 1. **Plug in** both displays, and the webcam to the display computer. 
 
-1.** Setup the interface computer** somewhere where participants can comfortable sit in front of it while also being able to see both displays. Plug in an external mouse to the interface computer. Also plug in Google Glass to the interface computer in a way that participants can wear Glass while it is plugged in.
+1. ** Setup the interface computer** somewhere where participants can comfortable sit in front of it while also being able to see both displays. Plug in an external mouse to the interface computer. Also plug in Google Glass to the interface computer in a way that participants can wear Glass while it is plugged in.
