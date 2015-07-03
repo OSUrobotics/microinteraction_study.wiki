@@ -40,3 +40,12 @@ You need two computers for this study. Perform the installation on both.
 
 1. **Setup the interface computer** somewhere where participants can comfortable sit in front of it while also being able to see both displays. Plug in an external mouse to the interface computer. Also plug in Google Glass to the interface computer in a way that participants can wear Glass while it is plugged in.
 
+# Software Configuration
+
+1. Open `microinteraction_study/launch/study_prereqs.launch`
+
+1. On line 22, update the address so that it points to the address of the computer both displays are plugged into, and update the user on line 25. You will need to configure a password-less key pair so roslaunch can do remote launching, or add a password attribute to the machine tag for the user.
+
+# Running
+
+Once all the components startup correctly, uncomment line 86 - this is the node that actually runs all the study conditions. To run the study, simply launch `study_prereqs.launch` from the web interface computer. It may be easier to ssh into this computer to run the launch file. If you do this, first run `export DISPLAY=:0`.
