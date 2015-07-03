@@ -1,4 +1,7 @@
 # Installation
+
+You need two computers for this study. Perform the installation on both.
+
 1. Create and initialize a catkin workspace
 
         mkdir -p study_ws/src
@@ -17,6 +20,7 @@
 1. Install dependencies
 
         rosdep install --from-paths src -i -y
+        sudo apt-get install devilspie2
 
 1. Compile
 
@@ -35,3 +39,4 @@
 1. **Plug in** both displays, and the webcam to the display computer. 
 
 1. **Setup the interface computer** somewhere where participants can comfortable sit in front of it while also being able to see both displays. Plug in an external mouse to the interface computer. Also plug in Google Glass to the interface computer in a way that participants can wear Glass while it is plugged in.
+
