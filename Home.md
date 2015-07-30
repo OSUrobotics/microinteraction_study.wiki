@@ -48,4 +48,6 @@ You need two computers for this study. Perform the installation on both.
 
 # Running
 
-Once all the components startup correctly, uncomment line 86 - this is the node that actually runs all the study conditions. To run the study, simply launch `study_prereqs.launch` from the web interface computer. It may be easier to ssh into this computer to run the launch file. If you do this, first run `export DISPLAY=:0`.
+To run the study, simply launch `study_prereqs.launch` from the web interface computer. It may be easier to ssh into this computer to run the launch file. If you do this, first run `export DISPLAY=:0`.
+
+Once all the prerequisites are started up, run `rosrun microinteraction_study run_study.py`. This begins the conditions.
